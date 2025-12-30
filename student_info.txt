@@ -1,0 +1,3 @@
+Name: Brusk Ferhat Esmer
+Student Number: 2210206307
+Course: Data Structures
